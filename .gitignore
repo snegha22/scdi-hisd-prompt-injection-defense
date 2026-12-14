@@ -1,0 +1,26 @@
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Model weights and Hugging Face cache (reproduced via scdi_hisd.train or HF Hub)
+checkpoints/
+
+# Frontend dependencies and build artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+frontend/.vite/
+
+# Local environment and OS files
+.env
+.env.local
+.DS_Store
+Thumbs.db
+*.log
