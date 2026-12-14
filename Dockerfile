@@ -12,6 +12,7 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
     USE_TF=0 \
     TOKENIZERS_PARALLELISM=false \
+    HF_HOME=/tmp/hf_home \
     PORT=7860
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
@@ -26,6 +27,7 @@ COPY backend/ ./backend/
 COPY data/ ./data/
 COPY results/ ./results/
 COPY --from=frontend-builder /app/frontend/dist ./frontend/dist
+RUN mkdir -p /app/checkpoints /tmp/hf_home && chmod -R 777 /app/checkpoints /tmp/hf_home
 
 EXPOSE 7860
 

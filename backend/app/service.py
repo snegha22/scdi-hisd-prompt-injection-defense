@@ -5,6 +5,7 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Dict, List, Optional
 import json
+import os
 import uuid
 
 import torch
@@ -94,6 +95,18 @@ class SCDIHISDService:
 
     def load(self) -> None:
         if self.pipeline is None:
+            hf_repo = os.environ.get("HF_MODEL_REPO", "").strip()
+            cal_file = self.checkpoint_dir / "calibration.npz"
+            if hf_repo and not cal_file.exists():
+                from huggingface_hub import snapshot_download
+
+                self.checkpoint_dir.mkdir(parents=True, exist_ok=True)
+                snapshot_download(
+                    repo_id=hf_repo,
+                    repo_type="model",
+                    local_dir=str(self.checkpoint_dir),
+                    token=os.environ.get("HF_TOKEN") or None,
+                )
             self.pipeline = SCDIHISDPipeline(
                 checkpoint_dir=self.checkpoint_dir,
                 device=self.device,

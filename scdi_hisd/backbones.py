@@ -166,6 +166,8 @@ class TransformerEnsemble:
             model.eval()
             if self.use_fp16:
                 model.half()
+            else:
+                model.float()
             model.to(self.device)
 
             self.models[spec.key] = model
