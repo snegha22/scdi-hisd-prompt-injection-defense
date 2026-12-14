@@ -2,7 +2,9 @@
 
 Reference implementation for **"Semantic Context Divergence and Hierarchical Intent Shift Detection for Robust Multi-Turn Prompt Injection Defense in Large Language Models"**.
 
-> **Live Demo:** `[Deployment link will be added here upon Space / Demo activation]`
+> **Live Interactive Web Demo:** [https://kkk9092-scdi-hisd.static.hf.space](https://kkk9092-scdi-hisd.static.hf.space)  
+> **Live GPU Verification (Google Colab):** [Open in Colab](https://colab.research.google.com/github/snegha22/scdi-hisd-prompt-injection-defense/blob/main/notebooks/SCDI_HISD_Colab_Verification.ipynb)  
+> **Pretrained 5-Backbone Checkpoints:** [https://huggingface.co/KKK9092/scdi-hisd-checkpoints](https://huggingface.co/KKK9092/scdi-hisd-checkpoints)
 
 ## Overview
 

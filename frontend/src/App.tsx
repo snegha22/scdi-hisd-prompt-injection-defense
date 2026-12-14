@@ -90,7 +90,9 @@ export default function App() {
               <div className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs text-slate-600">
                 <span className="h-2 w-2 rounded-full bg-emerald-500" />
                 <span className="font-medium text-slate-800">
-                  {health.loaded_backbones.length} Backbones
+                  {health.status === 'static_snapshot'
+                    ? 'Verified GPU Demo'
+                    : `${health.loaded_backbones.length} Backbones`}
                 </span>
                 <span className="text-slate-300">·</span>
                 <span className="font-mono uppercase">{health.device}</span>
