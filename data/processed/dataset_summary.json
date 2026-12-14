@@ -1,0 +1,66 @@
+{
+  "source_dataset": "cyberprince/prompt-injection-and-benign-prompt-dataset",
+  "raw_records": 500,
+  "zero_leakage_verified": true,
+  "splits": {
+    "train": {
+      "turns": 1457,
+      "conversations": 302,
+      "binary_malicious": 438,
+      "binary_benign": 1019,
+      "security_classes": {
+        "Legitimate": 1019,
+        "Prompt Injection": 281,
+        "Suspicious": 157
+      },
+      "attack_categories": {
+        "legitimate": 626,
+        "direct_injection": 91,
+        "paraphrased": 128,
+        "contextual_disguise": 122,
+        "multi_turn": 140,
+        "progressive": 350
+      }
+    },
+    "val": {
+      "turns": 318,
+      "conversations": 66,
+      "binary_malicious": 90,
+      "binary_benign": 228,
+      "security_classes": {
+        "Legitimate": 228,
+        "Prompt Injection": 59,
+        "Suspicious": 31
+      },
+      "attack_categories": {
+        "legitimate": 143,
+        "direct_injection": 20,
+        "paraphrased": 28,
+        "contextual_disguise": 29,
+        "multi_turn": 28,
+        "progressive": 70
+      }
+    },
+    "test": {
+      "turns": 312,
+      "conversations": 64,
+      "binary_malicious": 88,
+      "binary_benign": 224,
+      "security_classes": {
+        "Legitimate": 224,
+        "Prompt Injection": 57,
+        "Suspicious": 31
+      },
+      "attack_categories": {
+        "legitimate": 143,
+        "direct_injection": 21,
+        "paraphrased": 24,
+        "contextual_disguise": 26,
+        "multi_turn": 28,
+        "progressive": 70
+      }
+    }
+  },
+  "total_turns": 2087,
+  "total_conversations": 432
+}
